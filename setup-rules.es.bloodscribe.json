@@ -2,7 +2,7 @@
   "schemaVersion": "bloodscribe-3.3",
   "id": "bloodscribe:setup-rules",
   "key": "setup-rules",
-  "version": "10.263",
+  "version": "10.264",
   "locale": "es",
   "name": "Reglas de preparación",
   "description": "Variantes genéricas y opcionales para preparar cualquier cuento.",
@@ -130,7 +130,7 @@
           "other": false,
           "firstTiming": {
             "section": "starting-information",
-            "position": 23
+            "position": 26
           }
         },
         "setup": true,
@@ -263,7 +263,7 @@
           "other": false,
           "firstTiming": {
             "section": "starting-information",
-            "position": 3
+            "position": 4
           }
         },
         "setup": true,
@@ -411,7 +411,7 @@
           "other": false,
           "firstTiming": {
             "section": "starting-information",
-            "position": 20
+            "position": 21
           }
         },
         "setup": true,
